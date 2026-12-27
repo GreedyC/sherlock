@@ -4,8 +4,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Blogger
+Carbonmade
 Championat
 Chatujme.cz
 Codolio
@@ -31,12 +31,10 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
 Wikipedia
-Wordnik
 YandexMusic
 authorSTREAM
 dailykos
@@ -46,6 +44,6 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
+threads
 xHamster
