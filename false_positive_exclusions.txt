@@ -1,9 +1,10 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
+Championat
 Chatujme.cz
 Codecademy
 Codolio
@@ -23,7 +24,6 @@ ObservableHQ
 Odysee
 OurDJTalk
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
@@ -43,8 +43,9 @@ authorSTREAM
 dailykos
 fixya
 hunting
+igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
-xHamster
